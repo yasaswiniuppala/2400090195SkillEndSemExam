@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KL University Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<div class="logo"><span class="logo-main">KL University</span>
+<span class="logo-sub">Student Portal</span></div>
+<nav class="nav">
+<a href="#" class="nav-link active">Home</a>
+<a href="#" class="nav-link">Courses</a>
+<a href="#" class="nav-link">Results</a>
+<a href="#" class="nav-link">Support</a>
+</nav>
+<button id="themeToggle" class="btn-outline">🌙 Dark</button>
+</header>
+<main class="container">
+<section class="card card-login" id="loginSection">
+<h2>Student Login</h2>
+<form id="loginForm">
+<label for="regNo">Register Number</label>
+<input type="text" id="regNo" required>
+<label for="password">Password</label>
+<input type="password" id="password" required>
+<button type="submit" class="btn-primary">Login</button>
+</form>
+</section>
+<section class="card card-profile hidden" id="profileSection">
+<h2>Welcome, <span id="studentName">Student</span></h2>
+<p><strong>Register No:</strong> <span id="studentReg">2400090195</span></p>
+<h3>Today’s Classes</h3>
+<ul id="classList"></ul>
+<button id="logoutBtn" class="btn-outline">Logout</button>
+</section>
+<section class="card card-ann">
+<h2>Latest Announcements</h2>
+<ul id="announcementList"></ul>
+</section>
+</main>
+<footer class="footer">© 2025 KL University</footer>
+<script src="script.js"></script>
+</body>
+</html>
